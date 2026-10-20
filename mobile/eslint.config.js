@@ -7,4 +7,11 @@ module.exports = defineConfig([
   {
     ignores: ['dist/*'],
   },
+  {
+    // O padrão do app é buscar dados no efeito e alternar o estado de loading,
+    // o que a regra react-hooks/set-state-in-effect considera um anti-padrão.
+    rules: {
+      'react-hooks/set-state-in-effect': 'off',
+    },
+  },
 ]);
