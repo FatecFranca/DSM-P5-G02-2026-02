@@ -1,5 +1,7 @@
 # Projeto Integrador — DSM 5º Semestre
 
+# Alunos: Daniel Victor Olimpio Souza Moraes, Leonardo Sudário Delfino de Oliveira Flávio, Roberta Carreira Barcarollo, Gabriel Andrade Cintra
+
 Sistema que reúne e organiza informações públicas oficiais sobre parlamentares federais brasileiros (Câmara dos Deputados e Senado Federal), com classificação temática por machine learning e cálculo de compatibilidade temática a partir de critérios selecionados pelo usuário.
 
 Produção: `http://158.158.48.119/` · API: `http://158.158.48.119/docs`
